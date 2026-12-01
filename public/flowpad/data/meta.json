@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T11:19:44.008657+08:00",
-  "generatedAtLabel": "2026-12-01 11:19:44 Asia/Shanghai",
+  "generatedAt": "2026-12-02T05:40:12.117968+08:00",
+  "generatedAtLabel": "2026-12-02 05:40:12 Asia/Shanghai",
   "source": "okx-fallback",
-  "count": 546,
+  "count": 545,
   "errors": [
     "bybit: HTTP Error 403: Forbidden"
   ],
